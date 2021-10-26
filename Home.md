@@ -17,3 +17,5 @@
 ## IDEF0
 Контекстная:
 ![конт](https://sun9-81.userapi.com/impg/geNX_DXl0uTwghstJeHF0oSe10L9o2UJAk6UFA/T-rM8l1SH80.jpg?size=1028x714&quality=96&sign=e705a9cfd5468970079c8d50a5647e9b&type=album)
+Средний уровень:
+![срур](https://sun9-80.userapi.com/impg/Y0iMsWbROlNAY5_MNTb2Gl2wnqzg7tMykVne5Q/At6cOcxkhvA.jpg?size=1027x715&quality=96&sign=8d78ef074fcbc81557ea2771ae80bca8&type=album)
