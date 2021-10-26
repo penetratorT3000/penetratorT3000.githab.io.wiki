@@ -32,3 +32,4 @@
 ## DFD (Блок А4: Пользоваться)
 ![польз](https://sun9-21.userapi.com/impg/mq-GOslXz5popreAbEZj-AzVGy3d2bl6JK65jg/02I8CvXTGu8.jpg?size=1026x716&quality=96&sign=290c7aa67f0691bbd995209215ea63f2&type=album)
 
+![1](https://vk.com/sticker/51325/128.png)
