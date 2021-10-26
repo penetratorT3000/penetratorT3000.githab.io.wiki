@@ -27,4 +27,5 @@
 ![dfd](https://sun9-81.userapi.com/impg/Qcq0nQ-OxXiWWwVtFiAd5156UVVjndpccRNiYw/CpKGvKmRu-0.jpg?size=1028x712&quality=96&sign=665071f18023e67b31b03865ff80acf7&type=album)
 💡 Управляющий автомойкой по регламенту заполняет форму оформления заявки на мойку, используя данные из БД(Тип мойки, Доп услуги/аксуссуары, Цены на мойку) и вносит заявку в БД заявок для дальнейшей передачи заявки на исполнение, а также прикрепляет полученный отзыв к заявке к БД заявок через форму прикрепления отзыва к заявке.
 ## Диаграмма прицедентов
+![гьд](https://sun9-58.userapi.com/impg/-qwFrZUIphMz84T7ZLvzGl7qhMLBnRe-_AzjDA/Ceok1p3AppE.jpg?size=987x89&quality=96&sign=552cc9397bcd95774bbd808fbae7c66b&type=album)
 
