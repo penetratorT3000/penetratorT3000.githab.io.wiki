@@ -12,6 +12,7 @@
 ![диагр](https://user-images.githubusercontent.com/62118352/134921101-531f3b11-c747-4277-9f78-d6b3b50cf966.png)
 ## Диаграмма прецедентов
 ![диагр2](https://user-images.githubusercontent.com/62118352/134921251-cb53f18d-abaa-4375-8117-2806c66e5552.png)
+![2](https://vk.com/sticker/63078/128.png)
 
 ## Лабораторная 2
 ## IDEF0
