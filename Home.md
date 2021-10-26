@@ -16,3 +16,4 @@
 ## Лабораторная 2
 ## IDEF0
 Контекстная:
+![конт](https://sun9-81.userapi.com/impg/geNX_DXl0uTwghstJeHF0oSe10L9o2UJAk6UFA/T-rM8l1SH80.jpg?size=1028x714&quality=96&sign=e705a9cfd5468970079c8d50a5647e9b&type=album)
